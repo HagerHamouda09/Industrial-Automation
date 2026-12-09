@@ -6,6 +6,8 @@ A growing engineering portfolio documenting my learning journey, practical imple
 
 This repository is also intended to be a helpful learning resource for engineering students and anyone interested in industrial automation. It aims to provide practical circuit examples, simulations, and documentation that can help others understand and implement different control systems.
 
+**Important Note** : The circuits presented in this repository are primarily educational examples created for learning, simulation, and documentation purposes. They should not be considered approved industrial designs, standardized reference circuits, or ready-to-use solutions for real-world applications. Actual industrial implementations must be designed and verified according to applicable standards, safety requirements, and project-specific conditions.
+
 ## Current Focus
 
 ### Classic Control
