@@ -25,7 +25,7 @@ It uses momentary pushbuttons to energize a relay or contactor and maintain its 
 
 The circuit is implemented and simulated using **Automation Studio 7.0**.
 
-![alt text](image.png)
+![alt text](Circuit.png)
 
 ## 4. Operating Principle
 
@@ -75,13 +75,15 @@ This behavior is known as **No-Volt Release** and prevents unexpected automatic 
 
 ## 7. Simulation
 
-<video controls src="Automation Studio™ (DownLoadLy.iR) - [Start-Stop-with-Latching _ Electro1] 2026-12-09 02-17-34.mp4" title="Title"></video>
-
 1. Initial state – Relay OFF.
 2. Start button pressed – Relay energized.
 3. Start button released – Relay remains energized.
 4. Stop button pressed – Relay de-energized.
 
+
+## 7. Simulation Video
+
+[Watch the full circuit simulation](Simulation.mp4)
 ---
 
 *This circuit is part of an ongoing Classic Control learning portfolio. The repository aims to provide practical circuit examples and explanations for students and anyone learning industrial automation.*
