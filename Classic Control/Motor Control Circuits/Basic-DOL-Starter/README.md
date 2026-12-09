@@ -40,35 +40,10 @@ The circuit is implemented and simulated using **Automation Studio 7.0**.
 
 ## 4. Operating Principle
 
-### 4.1 Initial State (Motor OFF)
+The contactor (-KF1) connects the motor directly to the three-phase supply when the Start pushbutton (-SF1) is pressed. Its auxiliary NO contact (13–14) provides a self-holding path, keeping the contactor energized after the Start pushbutton is released.
 
-- The contactor coil (-KF1) is de-energized.
-- The Start pushbutton (-SF1) is normally open.
-- The Stop pushbutton (-SF2) is normally closed.
-- The auxiliary holding contact (-KF1 13–14) is open.
-- The three main power contacts of -KF1 are open.
-- The motor (-MA1) is disconnected from the three-phase supply and remains stationary.
+Pressing the Stop pushbutton (-SF2) interrupts the control circuit, de-energizing the contactor and disconnecting the motor from the supply.
 
-### 4.2 Motor Starting
-
-- Pressing the Start pushbutton (-SF1) closes its normally open contacts (13–14).
-- Current flows through the control circuit, energizing the contactor coil (-KF1).
-- The three main power contacts close, connecting the three-phase supply (L1, L2, L3) to the motor terminals (U, V, W).
-- The motor receives the 400 V three-phase supply and begins accelerating.
-
-### 4.3 Self-Holding Operation
-
-- When -KF1 energizes, its normally open auxiliary contact (13–14) closes.
-- This contact provides an alternative current path in parallel with the Start pushbutton.
-- Releasing -SF1 does not interrupt the current flowing to the contactor coil.
-- The contactor remains energized, keeping the main power contacts closed and the motor running.
-
-### 4.4 Motor Stopping
-
-- Pressing the Stop pushbutton (-SF2) opens its normally closed contacts (11–12).
-- This interrupts the current flowing to the contactor coil (-KF1).
-- The contactor de-energizes, opening its auxiliary holding contact and three main power contacts.
-- The motor is disconnected from the three-phase supply and begins to stop.
 
 ## 5. Motor Operation and Simulation Readings
 
@@ -79,15 +54,7 @@ The simulation provides two motor performance readings:
 
 During the initial OFF state, both readings are zero. When the motor starts, it accelerates and develops torque until it reaches its operating condition.
 
-## 6. Simulation
-
-1. Initial state – Contactor OFF and motor stationary.
-2. Start button pressed – Contactor energized and main power contacts closed.
-3. Motor starting – Motor accelerates and develops torque.
-4. Motor running – Motor reaches its operating speed.
-5. Stop button pressed – Contactor de-energized and motor disconnected from the supply.
-
-## 7. Simulation Video
+## 6. Simulation Video
 
 [Watch the full circuit simulation](Simulation.mp4)
 
