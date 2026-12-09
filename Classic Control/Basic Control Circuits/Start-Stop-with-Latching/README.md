@@ -81,7 +81,7 @@ This behavior is known as **No-Volt Release** and prevents unexpected automatic 
 4. Stop button pressed – Relay de-energized.
 
 
-## 7. Simulation Video
+## 8. Simulation Video
 
 [Watch the full circuit simulation](Simulation.mp4)
 ---
