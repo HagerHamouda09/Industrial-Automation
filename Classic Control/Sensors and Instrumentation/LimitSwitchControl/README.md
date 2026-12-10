@@ -45,6 +45,9 @@ This allows the limit switches to control motor direction according to the conve
 - **Electrical Interlocking:** Prevents the forward and reverse contactors from being energized simultaneously, avoiding an incorrect phase connection.
 - **No-Volt Release:** Prevents automatic restarting after a control power interruption.
 
+6. Simulation Video
+
+[Watch the full circuit simulation](Simulation.mp4)
 
 ---
 
