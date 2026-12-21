@@ -1,7 +1,7 @@
 # PLC Start-Stop Control with Latching
 
 **Category:** PLC Programming – Basic Control  
-**Software:** [Add PLC software used]  
+**Software:** Siemens TIA Portal
 **Programming Language:** Ladder Diagram (LAD)  
 **Control Type:** Start-Stop with Self-Holding (Latching)
 
@@ -33,6 +33,8 @@ The Start button activates the output, while the holding contact maintains its s
 ## Simulation
 
 Simulation Note: The Stop input is initialized to logic 1 to represent the normally closed physical push button when it is not pressed. Pressing Stop changes the input to logic 0, interrupting the control logic.
+
+[Watch the full circuit simulation](Simulation.mp4)
 
 ---
 
