@@ -88,6 +88,7 @@ All exercises are tested using PLC simulation to monitor input conditions, outpu
 
 PLC Course for Beginners – From Zero
 Instructor: Ahmed Sobhy (Elhabid)
+
 https://youtube.com/playlist?list=PLhcrt8YtF-FhyfZDv_9RVssEl6PL9_svf&si=fsm5xtZPxSwzIXy9
 
 This portfolio is based in part on the PLC learning materials presented in this course by Ahmed Sobhy (Elhabid).
