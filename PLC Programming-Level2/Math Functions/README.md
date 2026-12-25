@@ -56,7 +56,7 @@ Data type compatibility is important across PLC instructions, not only in the `C
 
 [Watch the full circuit simulation](Simulation.mp4)
 
-![alt text](Instant.png)
+![alt text](Instance.png)
 
 ![alt text](SimTable.png)
 
