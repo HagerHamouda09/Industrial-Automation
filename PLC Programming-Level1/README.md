@@ -92,7 +92,6 @@ Instructor: Ahmed Sobhy (Elhabid)
 https://youtube.com/playlist?list=PLhcrt8YtF-FhyfZDv_9RVssEl6PL9_svf&si=fsm5xtZPxSwzIXy9
 
 This portfolio is based in part on the PLC learning materials presented in this course by Ahmed Sobhy (Elhabid).
-
 ---
 
 This collection provides practical experience with fundamental Siemens S7-300 PLC programming concepts, building a foundation for more advanced industrial automation applications involving sequential control, motor management, and PLC-based process automation.
