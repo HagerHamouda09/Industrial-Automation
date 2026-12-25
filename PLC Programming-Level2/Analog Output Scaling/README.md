@@ -27,9 +27,9 @@ The PLC receives a frequency setpoint and performs the required scaling calculat
 
 The intended scaling relationship is:
 
-\[
+$$
 RawOutput = \frac{FrequencySetpoint \times 27648}{50}
-\]
+$$
 
 For a 0–50 Hz frequency range:
 
