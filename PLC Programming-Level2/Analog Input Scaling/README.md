@@ -40,15 +40,15 @@ In this example, the input represents a pressure signal with an engineering rang
 
 The scaling equation is:
 
-\[
+$$
 PressureValue = \frac{RawInput \times 10.0}{27648.0}
-\]
+$$
 
 At full scale:
 
-\[
+$$
 PressureValue = \frac{27648 \times 10.0}{27648} = 10.0
-\]
+$$
 
 ## Input and Output Configuration
 
