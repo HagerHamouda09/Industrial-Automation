@@ -56,7 +56,7 @@ The `#Timer` instance is stored in the FB's static memory and retains its timing
 
 ## Simulation
 
-[Watch the full circuit simulation](<u>Simulation.mp4</u>)
+[Watch the full circuit simulation](Simulation.mp4)
 
 ## Conclusion
 
