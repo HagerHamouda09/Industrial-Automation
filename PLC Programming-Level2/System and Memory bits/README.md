@@ -18,7 +18,7 @@ The system memory bits provide predefined logical states, while clock memory bit
 
 ![alt text](SystemBits.png)
 
-![alt text](MmeoryBits.png)
+![alt text](MemoryBits.png)
 
 
 ## Operating Principle
